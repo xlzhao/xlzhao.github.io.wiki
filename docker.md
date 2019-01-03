@@ -1,11 +1,11 @@
-# 启动 docker 服务
+### 启动 docker 服务
 sudo systemctl start docker
 
-# 构建image
-docker build -t <dockernameortag>:<version> --compress .
-# 运行image
+### 构建image
+`docker build -t <dockernameortag>:<version> --compress .`
+### 运行image
 docker run --name <alias> -p 6001:6001 -p 8880:8880 -dit <dockernameortag>:<version>
-# host 方式运行
+### host 方式运行
 docker run --name <alias> --net="host" -dit <dockernameortag>:<version>
 
 # 导出image
